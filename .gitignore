@@ -309,6 +309,10 @@ paket-files/
 # FAKE - F# Make
 .fake/
 
+# Next.js build output
+.next/
+*.tsbuildinfo
+
 # CodeRush personal settings
 .cr/personal
 
